@@ -235,5 +235,5 @@ JavaScript
 Pop-Up Windows
  
 ## Server/Hosting Information
- ![Server/Hosting Information](https://github.com/stoneliz/TheWindingPath/blob/master/images/server-hosting-info.png)
+ ![Server/Hosting Information](https://github.com/pianohagens/noHurtToTry/blob/master/info.png)
  
