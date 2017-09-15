@@ -1,5 +1,5 @@
-#Project: The Winding Path  
-#Theme Name: noHurtToTry
+# Theme Name: noHurtToTry 
+## Project: The Winding Path  
 Kyrrah Nork  
 kyrrahnork@gmail.com  
 206.605.0508  
