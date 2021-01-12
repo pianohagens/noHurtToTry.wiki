@@ -1,8 +1,8 @@
 # Theme Name: noHurtToTry 
 ## Project: The Winding Path  
-Kyrrah Nork  
-kyrrahnork@gmail.com  
-206.605.0508  
+Kyr rk  
+kyrk@gmail.com  
+123.123.1234
 
 Design Team: [Tomomi Matsuzaki](tomomi.523@gmail.com) & [Trang Pham](trangpham1992@gmail.com)  
 Development Team: [Piano Hagens](pianohagens@gmail.com), [Sicheng Zhu](szhu0007@seattlecentral.edu) & [Liz Stone](stoneliz@hotmail.com)
